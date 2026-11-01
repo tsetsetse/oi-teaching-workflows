@@ -1,6 +1,6 @@
 # 教学工作流整合包
 
-本包为v0.7.0，将统一入口、六个专门工作流和四个自有能力模块一起分发，共十一个完整技能，包含各技能的SKILL.md、参考资料、模板、脚本和示例资源。运行任务时按需要读取模块，不把所有指令一次性加载。
+本包为v0.7.1，将统一入口、六个专门工作流和四个自有能力模块一起分发，共十一个完整技能，包含各技能的SKILL.md、参考资料、模板、脚本和示例资源。运行任务时按需要读取模块，不把所有指令一次性加载。
 
 统一入口为 [teaching-workflows：编程教学工作台](skills/teaching-workflows/SKILL.md)。它识别目标与执行范围、按需分派、衔接来源与核验记录，并在续做时定位未完成和受影响阶段；各模块仍可独立调用。
 
@@ -10,7 +10,7 @@
 | [project-teaching](skills/project-teaching/SKILL.md) | 各知识点情境化/项目课、阶段版本、教师支架及功能/解释/独立/迁移验收 |
 | [lesson-preparation](skills/lesson-preparation/SKILL.md) | 教师讲义、课堂练习、作业、拓展与按难点配交互 |
 | [courseware-delivery](skills/courseware-delivery/SKILL.md) | PPT分镜、视觉协作、可编辑PPTX、原生备注与验收 |
-| [contest-exam-analysis](skills/contest-exam-analysis/SKILL.md) | 单题、GESP与CSP整卷解析、多视角、分层完整代码及核验 |
+| [contest-exam-analysis](skills/contest-exam-analysis/SKILL.md) | 单题、GESP与CSP整卷解析；逐项范围/性质分层、正文完整代码、按需交互及核验 |
 | [practice-assessment-feedback](skills/practice-assessment-feedback/SKILL.md) | 四类作业测评、详细教师诊断和完整补练、鼓励型家长草稿；依据作答、课堂观察等个人证据 |
 
 | 内置完整能力 | 主要作用 |
@@ -20,10 +20,12 @@
 | [interactive-algorithm-demo](skills/interactive-algorithm-demo/SKILL.md) | 可修改数据、逐步回退、代码与状态同步的离线演示；附前缀和模板与自检 |
 | [csp-contest-author](skills/csp-contest-author/SKILL.md) | CSP命题、改编、组卷、数据与验题；原卷题解由解析入口负责 |
 
+本次修订强化竞赛解析：逐项覆盖数据范围与特殊性质，各方案的推导和完整代码直接进入正文，并按难点关联离线交互演示。解析模块版本为v0.5.1；其他模块保持原有能力。
+
 ## 安装与使用
 
 整合包采用根目录plugin.json和skills/的portable plugin布局。支持此格式的宿主可把它作为一个插件加载；本包没有新增MCP服务、账号连接或生命周期钩子。
-使用官方skill-installer，从固定标签v0.7.0取得skills/下十一个完整目录，先装到空的暂存位置，再核验、备份已有安装并启用。逐步命令、启用检查与回退见[GitHub安装说明](https://github.com/tsetsetse/oi-teaching-workflows#安装先取得固定版本再启用)。选择一种启用方式，保留唯一有效的同名技能；portable插件宿主加载尚未实测。
+使用官方skill-installer，从固定标签v0.7.1取得skills/下十一个完整目录，先装到空的暂存位置，再核验、备份已有安装并启用。逐步命令、启用检查与回退见[GitHub安装说明](https://github.com/tsetsetse/oi-teaching-workflows#安装先取得固定版本再启用)。选择一种启用方式，保留唯一有效的同名技能；portable插件宿主加载尚未实测。
 
 已有同名安装时，先核对内容并完整备份到技能发现目录之外，再安装选定的固定快照；安装失败恢复备份。不要把开发源码目录直接作为固定安装副本。安装后在教学项目的新对话中使用 `$teaching-workflows` 发起任务；该安装版本包含的各模块也保留独立调用方式。源码同步、文件复制与宿主发现分别验证，不互相替代。
 
