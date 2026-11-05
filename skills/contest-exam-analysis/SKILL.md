@@ -2,7 +2,7 @@
 name: contest-exam-analysis
 description: 当用户要求编写或核验单个竞赛题解、GESP 一至八级整卷解析，或 CSP-J/S 初赛与复赛逐题详细解析时使用。覆盖原卷核对、逐小问解析、多视角解法、分层得分完整代码与验证；命题组卷使用相应命题技能。
 metadata:
-  version: "0.5.1"
+  version: "0.5.2"
 ---
 
 # 竞赛与等级考试解析核验

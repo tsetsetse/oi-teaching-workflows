@@ -2,7 +2,7 @@
 
 面向青少儿 C++、Python 教学的工作流套件。通过 **编程教学工作台 `teaching-workflows`** 统一发起阶段规划、项目教学与作品验收、备课、课件交付、竞赛/等级考试解析及作业测评与学情反馈，按需读取配套 Skills。
 
-**当前正式版 v0.7.1 包含 1 个统一入口＋6 个专门工作流＋4 个完整能力模块，共 11 个技能目录。** 统一入口组织流程，各模块也能独立使用。工作流源码、已安装技能和课程材料分别保存；同步 GitHub 不会自动更新本机技能或改动课程。
+**当前正式版 v0.7.2 包含 1 个统一入口＋6 个专门工作流＋4 个完整能力模块，共 11 个技能目录。** 统一入口组织流程，各模块也能独立使用。工作流源码、已安装技能和课程材料分别保存；同步 GitHub 不会自动更新本机技能或改动课程。
 
 ## 当前包含哪些内容
 
@@ -22,7 +22,7 @@
 | `interactive-algorithm-demo` | 可修改数据、逐步执行、代码与状态同步的离线HTML演示，附模板和自检 |
 | `csp-contest-author` | 命题、改编、组卷、数据与验题包；正式原卷题解由解析工作流负责 |
 
-正式套件下载见 [GitHub Release v0.7.1](https://github.com/tsetsetse/oi-teaching-workflows/releases/tag/v0.7.1)，附件含完整 ZIP 及 SHA-256 校验文件。
+正式套件下载见 [GitHub Release v0.7.2](https://github.com/tsetsetse/oi-teaching-workflows/releases/tag/v0.7.2)，附件含完整 ZIP 及 SHA-256 校验文件。
 
 ## 统一入口怎样组织工作
 
@@ -118,7 +118,7 @@
 
 **分层得分要求**：先逐项分析数据范围、测试点/子任务和特殊性质，明确基础/小范围、暴力、各可利用特殊性质、组合与完整解的对应关系，再按原分值和规则建立对照表。**每种解法的思路、正确性、复杂度和完整代码直接放入最终解析正文的对应小节，同时保留逐字一致的独立完整程序**，不能只给代码链接或只展示完整解。同分档的不同视角也说明实现与取舍；共用方法的条件逐项解释，不硬凑不存在的档位。理论覆盖、本地实测和待核对正式分数分别标记，不直接相加不同程序的分数。
 
-v0.7.1 整合包纳入解析模块 v0.5.1：逐项性质覆盖、正文完整代码与逐方案交互辅助的要求随固定标签一起分发。
+v0.7.2 整合包纳入解析模块 v0.5.2：逐项性质覆盖、正文完整代码与逐方案交互辅助的要求随固定标签一起分发。
 
 **典型交付**：Markdown 解析、逐题覆盖清单、各层完整程序、测试清单与核验记录；交互演示按难点选配。原卷识别、人工审查、编译运行和正式评测分别说明，本地通过不等于官方通过。
 
@@ -159,6 +159,8 @@ v0.7.1 整合包纳入解析模块 v0.5.1：逐项性质覆盖、正文完整代
 | [interactive-algorithm-demo](skills/interactive-algorithm-demo/SKILL.md) | 制作可离线打开的单文件 HTML，用修改数据、逐步执行和代码/状态同步帮助观察过程 | 讲义、题解、课件共用同一演示；也可只做演示 |
 | [csp-contest-author](skills/csp-contest-author/SKILL.md) | 命制或改编 CSP-J/S 第二轮编程题与模拟赛，提供题面、题解、标准与暴力程序、可复现数据及验题记录 | 原创/改编题包、赛前模拟与数据核验 |
 
+v0.7.2 更新（2026-11-05）：交互演示支持一步内部的数值读取、运算与写回，播放控制区放在演示上方、靠近动画。数组/表格优先在真实格子上流转；关系拥挤时可选紧凑辅助区。[前缀和示例](skills/interactive-algorithm-demo/assets/prefix-sum.html) 展示两种方式，支持暂停续播、调速、重播本步及写回后提交数值。备课、解析和课件共用场景/代码/状态及验收记录；具体要求见[交互技能](skills/interactive-algorithm-demo/SKILL.md)，本轮证据见[开发验证](docs/interactive-data-flow-validation.md)。下述固定版本安装包含本次优化。
+
 ## 安装：先取得固定版本，再启用
 
 三种工具安装的是同一套 11 个完整技能，入口和调用方式各有不同。**推荐先完整安装，再在任务中按需调用。** 仅安装统一入口不会同时安装它引用的其他模块。
@@ -173,39 +175,39 @@ v0.7.1 整合包纳入解析模块 v0.5.1：逐项性质覆盖、正文完整代
 
 文中的 `~` 表示当前使用者的个人主目录。Windows 文件资源管理器可用 `%USERPROFILE%\.agents\skills` 或 `%USERPROFILE%\.claude\skills` 打开对应个人位置；在 WSL 中运行工具时，使用该 Linux 环境的主目录。先确认工具实际运行在哪个环境，再复制技能。
 
-### 1. 通用准备：下载并核对 v0.7.1
+### 1. 通用准备：下载并核对 v0.7.2
 
 **图形界面方式：**
 
-1. 打开 [v0.7.1 Release](https://github.com/tsetsetse/oi-teaching-workflows/releases/tag/v0.7.1)。当前仓库公开，发布附件可直接下载；若使用私有镜像，需有相应访问权限。
-2. 下载附件 `oi-teaching-workflows-0.7.1.zip` 和同名 `.zip.sha256`，放在同一文件夹。
+1. 打开 [v0.7.2 Release](https://github.com/tsetsetse/oi-teaching-workflows/releases/tag/v0.7.2)。当前仓库为私有，访问 Release、下载附件及安装需使用有权访问该仓库的 GitHub 账号。
+2. 下载附件 `oi-teaching-workflows-0.7.2.zip` 和同名 `.zip.sha256`，放在同一文件夹。
 3. 核对 ZIP 校验值，再解压到普通下载或暂存目录。进入能看到 `plugin.json` 和 `skills/` 的那一层，后文称为“解包目录”。
 4. 查看 `skills/`：应包含总表中的 11 个完整技能目录，每个都有 `SKILL.md`。`agents/`、`references/`、`assets/`、`scripts/` 等实际资源都要保留。
 
 macOS/Linux 可在下载文件夹中校验：
 
 ```sh
-shasum -a 256 -c oi-teaching-workflows-0.7.1.zip.sha256
+shasum -a 256 -c oi-teaching-workflows-0.7.2.zip.sha256
 ```
 
 Windows PowerShell 可分别读取实际值和校验文件，对比其中的 SHA-256：
 
 ```powershell
-Get-FileHash .\oi-teaching-workflows-0.7.1.zip -Algorithm SHA256
-Get-Content .\oi-teaching-workflows-0.7.1.zip.sha256
+Get-FileHash .\oi-teaching-workflows-0.7.2.zip -Algorithm SHA256
+Get-Content .\oi-teaching-workflows-0.7.2.zip.sha256
 ```
 
 **Git 方式：**也可使用已配置的 GitHub Git 认证，克隆固定标签到新的普通目录：
 
 ```sh
-git clone --branch v0.7.1 --depth 1 \
-  https://github.com/tsetsetse/oi-teaching-workflows.git oi-teaching-workflows-v0.7.1
+git clone --branch v0.7.2 --depth 1 \
+  https://github.com/tsetsetse/oi-teaching-workflows.git oi-teaching-workflows-v0.7.2
 ```
 
 使用 SSH 认证时，将仓库地址换成 `git@github.com:tsetsetse/oi-teaching-workflows.git`。不要将令牌写进命令或课程文件。可先用下列只读命令确认标签可访问；返回标签记录后再下载：
 
 ```sh
-git ls-remote https://github.com/tsetsetse/oi-teaching-workflows.git refs/tags/v0.7.1
+git ls-remote https://github.com/tsetsetse/oi-teaching-workflows.git refs/tags/v0.7.2
 ```
 
 克隆所得目录也可作为后文的解包目录，里面的 `skills/` 内容相同。首次安装按对应宿主的步骤操作；已有同名技能时，先按[更新与回退](#更新与回退)备份，再整体替换，不直接合并旧目录。
@@ -243,7 +245,7 @@ Codex 官方支持个人 `~/.agents/skills/` 与项目 `.agents/skills/`；只�
 
 可以把下面这段任务交给 Codex：
 
-> 使用 $skill-installer，从 tsetsetse/oi-teaching-workflows 的 v0.7.1 取得 README 列出的全部 11 个 skills 目录。先安装到新建的临时目录，核对资源完整性，再安装到当前环境实际发现的个人技能目录。已有同名技能先核对差异并完整备份到技能发现目录之外，保留自定义修改及原有别名关系；不要直接覆盖或合并旧目录。完成后报告版本、安装位置、备份位置和实际核验结果。
+> 使用 $skill-installer，从 tsetsetse/oi-teaching-workflows 的 v0.7.2 取得 README 列出的全部 11 个 skills 目录。先安装到新建的临时目录，核对资源完整性，再安装到当前环境实际发现的个人技能目录。已有同名技能先核对差异并完整备份到技能发现目录之外，保留自定义修改及原有别名关系；不要直接覆盖或合并旧目录。完成后报告版本、安装位置、备份位置和实际核验结果。
 
 <details>
 <summary>展开：macOS/Linux 官方安装器命令</summary>
@@ -255,7 +257,7 @@ workflow_installer="${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/s
 workflow_stage="$(mktemp -d /tmp/oi-teaching-install.XXXXXX)"
 python3 "$workflow_installer" \
   --repo tsetsetse/oi-teaching-workflows \
-  --ref v0.7.1 \
+  --ref v0.7.2 \
   --method git \
   --dest "$workflow_stage" \
   --path \
@@ -282,7 +284,7 @@ python3 "$workflow_installer" \
 
 **个人安装，适合在多个教学项目中复用：**
 
-1. 按通用准备取得 v0.7.1，打开个人主目录下的 `.claude/skills/`，不存在就创建。
+1. 按通用准备取得 v0.7.2，打开个人主目录下的 `.claude/skills/`，不存在就创建。
 2. 把解包目录 `skills/` 里面的 11 个完整技能文件夹复制进去；已有同名目录先备份。最终入口应为 `~/.claude/skills/teaching-workflows/SKILL.md`，其余十个与它同级。
 3. 在 Claude Code 中打开自己的课程项目，开始新会话。
 4. 输入下列任务，检查是否读取入口和所选模块：
@@ -315,7 +317,7 @@ teaching-workflows.zip
 <details>
 <summary>展开：用 Python 一次准备 11 个单技能 ZIP</summary>
 
-在刚下载解开的干净目录中运行以下命令（能看到 `skills/` 的那一层），需要 Python 3.10+。下面的终端写法适用于 macOS/Linux；Windows 可将 `from pathlib` 到 `print(...)` 的 Python 正文保存为解包目录中的 `package_workbuddy.py`，在该目录用 PowerShell 运行 `py -3 package_workbuddy.py`。命令只创建 `workbuddy-skill-zips-v0.7.1/`，不改动技能，不安装到 WorkBuddy；同名输出目录已存在时会停止，避免覆盖：
+在刚下载解开的干净目录中运行以下命令（能看到 `skills/` 的那一层），需要 Python 3.10+。下面的终端写法适用于 macOS/Linux；Windows 可将 `from pathlib` 到 `print(...)` 的 Python 正文保存为解包目录中的 `package_workbuddy.py`，在该目录用 PowerShell 运行 `py -3 package_workbuddy.py`。命令只创建 `workbuddy-skill-zips-v0.7.2/`，不改动技能，不安装到 WorkBuddy；同名输出目录已存在时会停止，避免覆盖：
 
 ```sh
 python3 - <<'PYCODE'
@@ -325,8 +327,8 @@ from shutil import make_archive
 source = Path("skills")
 skills = sorted(p for p in source.iterdir() if (p / "SKILL.md").is_file())
 if len(skills) != 11:
-    raise SystemExit("应有 11 个技能，请确认当前目录和 v0.7.1 包是否完整")
-output = Path("workbuddy-skill-zips-v0.7.1")
+    raise SystemExit("应有 11 个技能，请确认当前目录和 v0.7.2 包是否完整")
+output = Path("workbuddy-skill-zips-v0.7.2")
 output.mkdir()
 for skill in skills:
     print(make_archive(str(output / skill.name), "zip", root_dir=skill))
@@ -369,7 +371,7 @@ python3 "<技能安装根目录>/csp-contest-author/scripts/audit_package.py" --
 
 | 现象 | 优先检查 |
 | --- | --- |
-| GitHub 显示 404 或下载失败 | 核对固定标签、附件名称、网络与 Git 认证；私有镜像另需登录有权账号 |
+| GitHub 显示 404 或下载失败 | 核对固定标签、附件名称、网络与 Git 认证；私有仓库需登录有权账号 |
 | 能看到入口，提示缺少模块 | 是否完整安装了其余十个技能，名称、启用状态和相对资源是否正确 |
 | 复制后没有出现技能 | 是否多套目录、只复制了说明文件、放错宿主位置或被配置禁用；开启新会话重查 |
 | 可以备课，不能生成 PPT 或打开演示 | 当前宿主是否提供相应设计/制作/浏览器工具，以及所需运行环境 |
@@ -449,7 +451,7 @@ python3 "<技能安装根目录>/csp-contest-author/scripts/audit_package.py" --
 
 ## 更新与回退
 
-1. 用新固定标签先取得空的暂存副本，核对该版本的全部技能和所需资源（v0.7.1为十一个）；不要移动已发布标签，也不要用 `main` 代替安装版本。
+1. 用新固定标签先取得空的暂存副本，核对该版本的全部技能和所需资源（v0.7.2为十一个）；不要移动已发布标签，也不要用 `main` 代替安装版本。
 2. 清点实际发现目录中的同名目录与别名，检查原技能是否有自定义修改。完整备份受影响旧目录到发现目录以外，例如 `~/.agents/skill-backups/oi-teaching-workflows/<日期>-<旧版本>/`；记录真实目标和别名关系。不要把备份留在 `skills/` 内以免被再次发现。
 3. 将对应旧目录移出发现位置，再复制完整新目录，逐文件核对。保留其他技能与系统技能；不要删除或合并整个个人技能目录。失败时移出已放入的新版目录，恢复本次备份和别名。
 4. 在新对话中完成只读入口检查和小课例；确认后保留版本及安装记录。版本标签、源码仓库、个人安装分别核对，不能把推送成功当作安装完成。
@@ -460,10 +462,10 @@ python3 "<技能安装根目录>/csp-contest-author/scripts/audit_package.py" --
 需要维护源码或构建整合包时，另克隆固定标签到技能目录之外：
 
 ```sh
-git clone --branch v0.7.1 --depth 1 \
-  https://github.com/tsetsetse/oi-teaching-workflows.git oi-teaching-workflows-v0.7.1
-cd oi-teaching-workflows-v0.7.1
-python3 scripts/build_bundle.py --output dist/oi-teaching-workflows-0.7.1.zip
+git clone --branch v0.7.2 --depth 1 \
+  https://github.com/tsetsetse/oi-teaching-workflows.git oi-teaching-workflows-v0.7.2
+cd oi-teaching-workflows-v0.7.2
+python3 scripts/build_bundle.py --output dist/oi-teaching-workflows-0.7.2.zip
 ```
 
 ZIP采用根 `plugin.json` 与 `skills/` 的portable插件布局，含十一个完整技能、整包说明、逐文件哈希清单，旁置整个ZIP的SHA-256。它用于整包携带与支持该格式宿主的后续测试；**生成或下载ZIP不等于宿主已加载/启用**。个人技能安装与portable插件宿主加载分别核验，不把后者列为已通过。[官方打包说明](https://developers.openai.com/plugins/build/plugins)
@@ -472,7 +474,7 @@ ZIP采用根 `plugin.json` 与 `skills/` 的portable插件布局，含十一个�
 
 ```sh
 cd dist
-shasum -a 256 -c oi-teaching-workflows-0.7.1.zip.sha256
+shasum -a 256 -c oi-teaching-workflows-0.7.2.zip.sha256
 ```
 
 开发检查从源码仓库根目录运行：
@@ -507,6 +509,6 @@ docs/                      实施计划与验证记录
 dist/                      构建归档（忽略，不自动随Git提交）
 ```
 
-整包内容见[BUNDLE.md](BUNDLE.md)，开发证据见[项目教学验证](docs/project-teaching-validation.md)，本版发布与安装证据见[v0.7.1验证记录](docs/v0.7.1-release-validation.md)；早期统一入口见[验证记录](docs/unified-entry-validation.md)，教学样例见[示例与验证](examples/README.md)。真实学生信息、密钥、付费课程与整套日常成品不进入源码仓库。
+整包内容见[BUNDLE.md](BUNDLE.md)，开发证据见[项目教学验证](docs/project-teaching-validation.md)，本版发布与安装证据见[v0.7.2验证记录](docs/v0.7.2-release-validation.md)；早期统一入口见[验证记录](docs/unified-entry-validation.md)，教学样例见[示例与验证](examples/README.md)。真实学生信息、密钥、付费课程与整套日常成品不进入源码仓库。
 
-当前仓库公开可读取，尚未选择开源许可证。四项自有技能按用户授权纳入，第三方扩展未被自动复制或重新授权；课程材料的权利单独处理。
+当前仓库为私有，访问需有相应权限，尚未选择开源许可证。四项自有技能按用户授权纳入，第三方扩展未被自动复制或重新授权；课程材料的权利单独处理。
